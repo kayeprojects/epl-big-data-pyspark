@@ -1,0 +1,23 @@
+# Local Java/Python runtimes, build artifacts, reports, and raw/scaled datasets
+runtime/
+.deck_build/
+.chart-data-*/
+outputs/
+laporan_ringkas.md
+*.docx
+*.pdf
+*.pptx
+
+data/raw_seasons/
+data/bench_csv/
+data/bench_parquet/
+data/scaled_csv/
+data/scaled_parquet/
+data/epl_dirty.csv
+data/epl_original.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
